@@ -1,1 +1,2 @@
 To download VM you need to get VM workstation.
+-For the Linux to installed that one it was a bit more hard due to the fact that i need to installed Ubuntu Linux which I didn't know I needed to. But beside that it was easy.
