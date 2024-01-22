@@ -1,0 +1,1 @@
+To download VM you need to get VM workstation.
