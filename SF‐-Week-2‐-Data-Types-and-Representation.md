@@ -1,0 +1,1 @@
+What I learn that was important was that in hexdecimal it goes form 128, 64, 32, 16, 8, 4, 2, 1. The Math for this is that 2^2 except for the frist one. Also I learn that there only 2 decaiml places. So when 80 + 40 it becomes C0. After the 9 digit it goes to ABC.
